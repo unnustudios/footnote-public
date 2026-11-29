@@ -1,0 +1,93 @@
+/* One small stylesheet with no build step, no framework and no fonts to fetch: these pages
+   exist to be read and to load from anywhere, including a reviewer's browser on a bad
+   connection. Colours are the app's own (Harbour), in light and in dark. */
+
+:root {
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --text: #14213d;
+  --muted: #55607a;
+  --accent: #1f5bd8;
+  --border: #dde3ee;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1522;
+    --surface: #1a2233;
+    --text: #e8edf7;
+    --muted: #a3adc2;
+    --accent: #8db2ff;
+    --border: #2a3448;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
+
+h1 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.5rem;
+}
+
+h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 2.4rem 0 0.6rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--border);
+}
+
+h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 1.6rem 0 0.4rem;
+}
+
+p, li { color: var(--muted); }
+li { margin-bottom: 0.4rem; }
+ul { padding-left: 1.2rem; }
+
+strong { color: var(--text); font-weight: 600; }
+
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.15em; }
+
+.icon { display: block; width: 72px; height: 72px; margin: 0 0 1.2rem; }
+.lead { font-size: 1.05rem; margin-bottom: 0.5rem; }
+.meta { font-size: 0.85rem; margin-top: 0; }
+.back { margin: 0 0 1.6rem; font-size: 0.9rem; }
+
+/* The "not financial advice" notice: a card with the accent rail, the app's "lit" style. */
+.notice {
+  margin: 2rem 0 0;
+  padding: 1rem 1.2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 14px;
+}
+.notice p { margin: 0; }
+.notice p + p { margin-top: 0.5rem; }
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--border);
+}
+footer p { font-size: 0.85rem; margin: 0; }
+footer p + p { margin-top: 0.4rem; }
