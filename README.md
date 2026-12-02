@@ -1,8 +1,8 @@
 # footnote-public
 
 The public pages for **Footnote: Story Behind Stocks**, a news reader that shows how the stocks
-of the companies you follow moved after the news, on iPhone, iPad and Mac: the landing page, the
-support page and the privacy policy that the App Store listing links to.
+of the companies you follow moved after the news, on iPhone, iPad and Mac: the landing page that
+advertising and posts link to, the support page and the privacy policy that the App Store listing links to.
 
 | Page | File |
 |---|---|
@@ -15,18 +15,33 @@ so those URLs can be served publicly without the source being public with them.
 
 ## How it is served
 
-GitHub Pages, deployed by `.github/workflows/static.yml` on every push to `main`. Plain HTML,
-one stylesheet and the app icon as an SVG: no Jekyll (hence `.nojekyll`), no build step, no
-framework, and nothing fetched from anywhere else. Colours and icon are the app's own (Harbour,
-ADR-0041 in the app repository).
+GitHub Pages, deployed by `.github/workflows/static.yml` on every push to `main`, under the app's own
+domain **`footnotestocks.com`** (app ADR-0068). Plain HTML, one stylesheet, the app icon as an SVG and
+the screenshots in `images/`: no Jekyll (hence `.nojekyll`), no build step, no framework, and nothing
+fetched from anywhere else. Colours and icon are the app's own (Harbour, ADR-0041 in the app repository).
+
+No cookies, no analytics script. The landing page is what ads and posts link to; how many people went
+on to the App Store is counted by App Store Connect, from the `ct=website` campaign token on the App Store
+link, without anything running on this site.
+
+The custom domain is set in the repository's **Settings → Pages → Custom domain** (a workflow-deployed
+site ignores a `CNAME` file), and only after the DNS records below exist, otherwise the old
+`unnustudios.github.io/footnote-public/` addresses redirect to a name that does not answer yet. Once it is
+set, GitHub redirects those old addresses to the same page on `footnotestocks.com`, so links already given
+out keep working.
+
+| DNS record (footnotestocks.com) | Value |
+|---|---|
+| `footnotestocks.com` | `CNAME unnustudios.github.io` (flattened at the apex), DNS only |
+| `www` | `CNAME unnustudios.github.io`, DNS only |
 
 The URLs for App Store Connect:
 
 | Field | URL |
 |---|---|
-| Marketing URL | `https://unnustudios.github.io/footnote-public/` |
-| Support URL | `https://unnustudios.github.io/footnote-public/support.html` |
-| Privacy Policy URL | `https://unnustudios.github.io/footnote-public/privacy.html` |
+| Marketing URL | `https://footnotestocks.com/` |
+| Support URL | `https://footnotestocks.com/support.html` |
+| Privacy Policy URL | `https://footnotestocks.com/privacy.html` |
 
 ## Changing the policy
 
