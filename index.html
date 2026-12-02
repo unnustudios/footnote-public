@@ -4,38 +4,77 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Footnote: the story behind stocks</title>
+<meta name="description" content="Read the news about the companies you follow, and see how their stocks moved in the days after it. For iPhone, iPad and Mac.">
+<link rel="canonical" href="https://footnotestocks.com/">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<!-- What a link to this page shows in posts and messages. -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://footnotestocks.com/">
+<meta property="og:title" content="Footnote: the story behind stocks">
+<meta property="og:description" content="The news about the companies you follow, and how their stocks moved after it.">
+<meta property="og:image" content="https://footnotestocks.com/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
+<body class="landing">
 <main>
 
-<img class="icon" src="icon.svg" alt="" width="72" height="72">
-<h1>Footnote</h1>
-<p class="lead">The story behind stocks. Read the news about the companies you follow, and see
-how their shares actually moved in the days after it.</p>
+<header class="hero">
+  <div class="hero-text">
+    <img class="icon" src="icon.svg" alt="" width="72" height="72">
+    <h1>The story behind stocks</h1>
+    <p class="lead">Footnote reads the news about the companies you follow and shows how their
+    shares actually moved in the days after it.</p>
+    <!-- When the App Store listing or pre-order is live, turn this into a link to it, with
+         ct=website at the end so App Store Connect counts the downloads that came from here. -->
+    <p class="cta"><span class="badge">Coming soon to the App Store</span></p>
+    <p class="small">For iPhone, iPad and Mac with Apple silicon. No account, no ads.</p>
+  </div>
+  <img class="phone hero-shot" src="images/chart-with-news.png" width="460" height="1000"
+       alt="AMD's price chart in Footnote, with a news marker on 27 November and the move after it">
+</header>
 
-<h2>What it does</h2>
-<ul>
-  <li><strong>Today</strong>: the latest news in tech, the environment and health, each article
-      with a short summary, what kind of news it is, the companies it is really about, and how
-      their stocks moved afterwards.</li>
-  <li><strong>Your watchlist</strong>: the tickers you follow, with the last close, a 30 day
-      line, and how much news there was this week and which way it leaned.</li>
-  <li><strong>News on the chart</strong>: each ticker's chart marks the days with news. Tap a
-      marker to see what happened, and what usually happens after news like it.</li>
-  <li><strong>Insights</strong>: the average move against the market one, three and five
-      trading days after news, by kind of news, by tone and by company. Groups too small to
-      trust are marked as such.</li>
-  <li><strong>Alerts</strong>, if you want them: a notification when there is significant news
-      on a ticker you follow.</li>
-  <li><strong>Search</strong> over titles, summaries and company names.</li>
-</ul>
-<p>On iPhone and iPad, and on Mac computers with Apple silicon.</p>
+<section>
+  <h2>The news, and what happened next</h2>
+  <div class="shots">
+    <figure>
+      <img class="phone" src="images/today.png" width="460" height="1000" loading="lazy"
+           alt="The Today screen: new articles, each with its kind of news and the move after it">
+      <figcaption><strong>Today.</strong> The latest news in tech, the environment and health,
+      each with a short summary, the companies it is really about and how their stock moved.</figcaption>
+    </figure>
+    <figure>
+      <img class="phone" src="images/article.png" width="460" height="1000" loading="lazy"
+           alt="An Nvidia article with its kind of news, its tone and a chart of the stock around it">
+      <figcaption><strong>Every story, on the chart.</strong> Open an article to see the
+      companies it names, whether it reads good or bad for them, and how the stock moved
+      around it.</figcaption>
+    </figure>
+    <figure>
+      <img class="phone" src="images/watchlist.png" width="460" height="1000" loading="lazy"
+           alt="The watchlist: tickers with their last close, a 30 day line and this week's news">
+      <figcaption><strong>Your watchlist.</strong> The tickers you follow, with the last close,
+      a 30 day line, and how much news there was this week and which way it leaned.</figcaption>
+    </figure>
+  </div>
+</section>
 
-<h2>No account</h2>
-<p>There is nothing to sign up for and no ads. Your watchlist and settings stay on your device.
-The <a href="privacy.html">privacy policy</a> has the details.</p>
+<section>
+  <h2>What usually happens after news like this</h2>
+  <p>Insights put all the articles together: the average move against the market after
+  earnings, outages, product launches or lawsuits, by tone and by company. Groups too small to
+  trust are marked as such, so one lucky day never looks like a pattern.</p>
+  <img class="wide" src="images/insights-ipad.jpg" width="1600" height="1103" loading="lazy"
+       alt="Footnote's Insights on iPad: the average move after each kind of news">
+  <p class="small">The same app on iPad and on the Mac, with room to show more at once.</p>
+</section>
+
+<section>
+  <h2>Nothing about you</h2>
+  <p>There is nothing to sign up for. Your watchlist and settings stay on your device, and
+  there are no ads and no tracking. This site has no cookies or analytics either. The
+  <a href="privacy.html">privacy policy</a> has the details.</p>
+</section>
 
 <div class="notice">
   <p><strong>Not financial advice.</strong> Footnote shows news and past price moves for
@@ -43,11 +82,9 @@ The <a href="privacy.html">privacy policy</a> has the details.</p>
   moves say nothing certain about future ones.</p>
 </div>
 
-<h2>Get in touch</h2>
-<p>Questions, problems or ideas: write to <a href="mailto:contact@unnustudios.com">contact@unnustudios.com</a>.
-There is also a <a href="support.html">support page</a> with answers to common questions.</p>
-
 <footer>
+  <p><a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a> ·
+  <a href="mailto:contact@unnustudios.com">contact@unnustudios.com</a></p>
   <p>Footnote is made by Marco Túlio Teixeira.</p>
 </footer>
 
